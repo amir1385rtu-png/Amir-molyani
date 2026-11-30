@@ -1,0 +1,19 @@
+{
+  "name": "shahr-mordegan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "City of the Dead - Android wrapper for the HTML game",
+  "scripts": {
+    "android:add": "cap add android",
+    "sync": "cap sync android",
+    "open:android": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/core": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0",
+    "@capacitor/assets": "^3.0.5"
+  }
+}
